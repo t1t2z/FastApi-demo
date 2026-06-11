@@ -1,0 +1,34 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+
+# Virtual environments
+fastapienv/
+.venv/
+venv/
+env/
+
+# Environment and local config
+.env
+.env.*
+
+# Python packaging/build artifacts
+build/
+dist/
+*.egg-info/
+
+# Frontend dependencies and build output
+fastapi-demo-products-get-post1/frontend/node_modules/
+fastapi-demo-products-get-post1/frontend/build/
+
+# Common editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
